@@ -3,13 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>Oficina Mecânica</title>
     <style>
+            @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
         *{
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: Arial, sans-serif;
+            font-family: Raleway, sans-serif;
         }
 
         .header-container{
@@ -56,7 +58,7 @@
             background-size: cover;
             background-position: center;
             background-attachment: fixed; 
-            filter: brightness(35%);
+            filter: brightness(30%);
         }
 
         .hero-text{
@@ -69,6 +71,7 @@
         .hero-text h1{
             font-size: 42px;
             margin-bottom: 20px;
+            font-weight: 500;
         }
 
         .hero-text p{
@@ -76,14 +79,16 @@
         }
 
         .benefits-section{
+            position: absolute;
             width: 100%;
             height: 120px;
             background-color: rgb(177, 24, 24);
             color: white;  
             text-align: center;
-            padding: 20px 0;
+            
+            gap: 20px;
             display: flex;
-            margin-top: -4px;
+            margin: -4px auto ;
         }
 
         .benefits-section h1{
