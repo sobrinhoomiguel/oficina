@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina Mecânica</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .header-container{
+            background-color: #e2e2e246;
+            width: 100%;
+            color: white;
+            padding: 35px 0;
+        }
+
+        .logo-title{
+            font-size: 27px;
+            margin-left: 40px;
+            font-weight: bold;
+            color: #6e0606;
+        }
+
+        nav a{
+            margin-left: 30px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            color: #6e0606;
+        }
+
+        .nav-links{
+            float: right;
+            margin-right: 220px;
+        }
+
+        .hero-container{
+            position: relative;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-img{
+            width: 100%;
+            height: 570px;
+
+            background-image: url('dd.avif');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; 
+            filter: brightness(35%);
+        }
+
+        .hero-text{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .hero-text h1{
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p{
+            font-size: 15px;
+        }
+
+        .benefits-section{
+            width: 100%;
+            height: 120px;
+            background-color: rgb(177, 24, 24);
+            color: white;  
+            text-align: center;
+            padding: 20px 0;
+            display: flex;
+            margin-top: -4px;
+        }
+
+        .benefits-section h1{
+            font-size: 18px;
+        }
+
+        .benefits-section p{
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <header>
+            <div class="logo-title">Oficina Mecânica</div>
+            <div class="nav-links">
+                <nav>
+                    <a href="#services">Serviços</a>
+                    <a href="#about">Sobre Nós</a>
+                    <a href="#contact">Contato</a>
+                    <a href="#login">Login</a>
+                </nav>
+            </div>
+        </header>
+    </div>
+    <div class="hero-container">
+        <div class="hero-img"></div>
+
+        <div class="hero-text">
+            <h1>MANUTENÇÃO DE AUTOMÓVEIS</h1>
+            <p>Conheça nosso centro automotivo e conheça nossos benefícios.</p>
+        </div>
+    </div>
+    <div class="main-container">
+        <main>
+            <div class="benefits-section">
+                <div class="cards">
+                    <h2>Mecânica</h2>
+                    <p>Nosso serviço mecânico é confiável e sem enrolação.</p>
+                    </div>
+                <div class="cards">
+                <h2>Balanceamento</h2>
+                <p>Utilizamos estruturas novas e importadas para o melhor balanceamento do seu automóvel.</p>
+                </div>
+                <div class="cards">
+                <h2>Guincho</h2>
+                <p>Temos um serviço especializado e pronto para atendimento imediato.</p>
+                </div>
+            </div>
+        <div class="welcome-section">
+            <h1>SEJA BEM-VINDO</h1>
+            <p>É um prazer te receber em nossa página web. Sinta-se á vontade para poder conhecer e agendar nossos serviços.</p>
+            <h2>AGENDE UMA VISTORIA</h2>
+            <img src="#" alt="">      
+        </div>
+                <div class="benefits-section2">
+                    <h1>POR QUE OFERECEMOS O MELHOR SERVIÇO PARA O SEU VEÍCULO?</h1>
+                    <p>Confira, e veja a qualidade e transparência que oferecemos!</p>
+                    <div class="benefit-item">
+                        <h2>ESTAMOS SEMPRE PERTO DE VOCÊ</h2>
+                        <p>Quando você mais precisar, nossa oficina mecânica estará de pronto atendimento para você cliente.</p>
+                        <h2>PREÇO QUE CABE NO SEU BOLSO</h2>
+                        <p>Não visamos apenas o financeiro, visamos a qualidade e aprovação do cliente.</p>
+                        <h2>PROFISSIONAIS QUALIFICADOS</h2>
+                        <p>Nossa equipe está montada de forma selecionada, visando garantir a eficiência e produção.</p>
+                    </div>
+                </div>
+                          <div class="marks">MARCAS QUE GARANTEM A NOSSA QUALIDADE</div>
+                <div class="marks-logos">
+                    <img src="#" alt="Logo Marca 1">
+                    <img src="#" alt="Logo Marca 2">
+                    <img src="#" alt="Logo Marca 3">
+                </div>
+            <div class="contact">
+                <h2>NOSSO TELEFONE</h2>
+                <p>(21) 9999-9999 | (21) 9999-9999</p>
+                <h2>NOSSO EMAIL</h2>
+                <p>oficinamecanica@gmail.com</p>
+                <h2>NOSSOS HORÁRIOS</h2>
+                <p>Segunda a Sábado, das 08h30 às 19h.</p>
+            </div>
+        </main>
+    </div>
+    <div class="footer-container">
+        <footer>
+            <div class="aws-back">
+                <h2>VOLTE SEMPRE</h2>
+                <p>Será um prazer receber você novamente!</p>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Youtube</a>
+                </div>
+            </div>
+            <div class="services">
+                <h2>NOSSOS SERVIÇOS</h2>
+                <li>Mecânica</li>
+                <li>Revisão</li>
+                <li>Troca de Óleo</li>
+                <li>Guincho</li>
+                <li>Balanceamento</li>
+                <li>Bateria</li>
+            </div>
+            <div class="localization">ENCONTRE-NOS
+            <p>Rua Nascimento Silva, 107<br>Ipanema, RJ 22421-020</p>
+            </div>
+            <div class="footer-space">&copy; 2025 Oficina Mecânica | Desenvolvido por Miguel Sobrinho</div>
+        </footer>
+    </div>
+    
+</body>
+</html>
